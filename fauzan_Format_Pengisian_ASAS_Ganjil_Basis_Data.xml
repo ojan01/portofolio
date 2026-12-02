@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<indexing>
+ <object index="6" name="Table1" object_type="table"/>
+ <paragraph index="8" node_type="writer" parent_index="6">LEMBAR PENGISIAN ASESMEN SUMATIF AKHIR SEMESTER (ASAS) GANJIL</paragraph>
+ <paragraph index="9" node_type="writer" parent_index="6">MATA PELAJARAN: BASIS DATA — PERANCANGAN BASIS DATA &amp; RELASI (HARI KE-2)</paragraph>
+ <paragraph index="10" node_type="writer" parent_index="6">KONSENTRASI KEAHLIAN PPLG — SMKN 4 TASIKMALAYA  |  TAHUN AJARAN 2026/2027</paragraph>
+ <object index="15" name="Table2" object_type="table"/>
+ <paragraph index="17" node_type="writer" parent_index="15">Nama Lengkap :Muhamnmad Fauzan Aditiya Pamungkas</paragraph>
+ <paragraph index="23" node_type="writer" parent_index="15">Kelas : 
+XI PPLG 4</paragraph>
+ <paragraph index="26" node_type="writer" parent_index="15">NIS / No. Peserta :2526-10-302</paragraph>
+ <paragraph index="32" node_type="writer" parent_index="15">Tanggal : 2. / :Desember/ 2026</paragraph>
+ <paragraph index="35" node_type="writer" parent_index="15">Tools / DBMS     : MySQL / MariaDB (Laragon / phpMyAdmin)</paragraph>
+ <paragraph index="41" node_type="writer" parent_index="15">Nilai / Skor : .............. / 100</paragraph>
+ <object alt="" name="Image1" object_type="graphic"/>
+ <object index="64" name="Table3" object_type="table"/>
+ <paragraph index="66" node_type="writer" parent_index="64">KETENTUAN PERANCANGAN BASIS DATA (HARI KE-2):</paragraph>
+ <paragraph index="67" node_type="writer" parent_index="64">1. Nama Database: db_jurusan</paragraph>
+ <paragraph index="69" node_type="writer" parent_index="64">2. Tabel tbl_mapel: Menyimpan data mata pelajaran (memuat id_mapel sebagai Primary Key dan nama_mapel).3. Tabel tbl_guru: Menyimpan identitas guru (minimal memuat id_guru sebagai Primary Key, nip, nama_guru, dan id_mapel sebagai Foreign Key — sesuaikan dengan kebutuhan field tambahan).</paragraph>
+ <paragraph index="70" node_type="writer" parent_index="64">4. Relasi &amp; Data Sampel: Hubungkan relasi antar-tabel (tbl_guru dan tbl_mapel) menggunakan Foreign Key serta isi data sampel agar siap diuji.</paragraph>
+ <paragraph index="73" node_type="writer">BAGIAN 1: Perancangan Struktur Tabel &amp; Tipe DataA. Struktur Tabel tbl_mapel (Tabel Master / Induk)</paragraph>
+ <object index="74" name="Table4" object_type="table"/>
+ <paragraph index="76" node_type="writer" parent_index="74">No</paragraph>
+ <paragraph index="79" node_type="writer" parent_index="74">Nama Field</paragraph>
+ <paragraph index="82" node_type="writer" parent_index="74">Tipe Data</paragraph>
+ <paragraph index="85" node_type="writer" parent_index="74">Ukuran
+(Length)</paragraph>
+ <paragraph index="88" node_type="writer" parent_index="74">Key / Constraint
+(PK / FK / AI / NOT NULL)</paragraph>
+ <paragraph index="91" node_type="writer" parent_index="74">Keterangan</paragraph>
+ <paragraph index="94" node_type="writer" parent_index="74">1</paragraph>
+ <paragraph index="97" node_type="writer" parent_index="74">id_mapel</paragraph>
+ <paragraph index="100" node_type="writer" parent_index="74">INT </paragraph>
+ <paragraph index="103" node_type="writer" parent_index="74">11</paragraph>
+ <paragraph index="106" node_type="writer" parent_index="74">PK, AI, NOT NULL </paragraph>
+ <paragraph index="109" node_type="writer" parent_index="74">ID mata pelajaran</paragraph>
+ <paragraph index="112" node_type="writer" parent_index="74">2</paragraph>
+ <paragraph index="115" node_type="writer" parent_index="74">nama_map</paragraph>
+ <paragraph index="118" node_type="writer" parent_index="74">VARCHAR</paragraph>
+ <paragraph index="121" node_type="writer" parent_index="74">100</paragraph>
+ <paragraph index="124" node_type="writer" parent_index="74">NOT NULL</paragraph>
+ <paragraph index="127" node_type="writer" parent_index="74">Nama mata pelajaran</paragraph>
+ <paragraph index="130" node_type="writer" parent_index="74">3</paragraph>
+ <paragraph index="133" node_type="writer" parent_index="74">(opsional)</paragraph>
+ <paragraph index="136" node_type="writer" parent_index="74">VARCHAR</paragraph>
+ <paragraph index="139" node_type="writer" parent_index="74">150</paragraph>
+ <paragraph index="142" node_type="writer" parent_index="74">NULL</paragraph>
+ <paragraph index="145" node_type="writer" parent_index="74">Keterangan mapel</paragraph>
+ <paragraph index="148" node_type="writer">B. Struktur Tabel tbl_guru (Tabel Berelasi / Anak)</paragraph>
+ <object index="149" name="Table5" object_type="table"/>
+ <paragraph index="151" node_type="writer" parent_index="149">No</paragraph>
+ <paragraph index="154" node_type="writer" parent_index="149">Nama Field</paragraph>
+ <paragraph index="157" node_type="writer" parent_index="149">Tipe Data</paragraph>
+ <paragraph index="160" node_type="writer" parent_index="149">Ukuran
+(Length)</paragraph>
+ <paragraph index="163" node_type="writer" parent_index="149">Key / Constraint
+(PK / FK / AI / NOT NULL)</paragraph>
+ <paragraph index="166" node_type="writer" parent_index="149">Keterangan</paragraph>
+ <paragraph index="169" node_type="writer" parent_index="149">1</paragraph>
+ <paragraph index="172" node_type="writer" parent_index="149">id_guru</paragraph>
+ <paragraph index="175" node_type="writer" parent_index="149">INT</paragraph>
+ <paragraph index="178" node_type="writer" parent_index="149">11</paragraph>
+ <paragraph index="181" node_type="writer" parent_index="149">PK, AI, NOT FULL</paragraph>
+ <paragraph index="184" node_type="writer" parent_index="149">ID guru</paragraph>
+ <paragraph index="187" node_type="writer" parent_index="149">2</paragraph>
+ <paragraph index="190" node_type="writer" parent_index="149">nip</paragraph>
+ <paragraph index="193" node_type="writer" parent_index="149">VARCHAR</paragraph>
+ <paragraph index="196" node_type="writer" parent_index="149">20</paragraph>
+ <paragraph index="199" node_type="writer" parent_index="149">UNIQUE, NOT FULL</paragraph>
+ <paragraph index="202" node_type="writer" parent_index="149">Nomor induk pegawai </paragraph>
+ <paragraph index="205" node_type="writer" parent_index="149">3</paragraph>
+ <paragraph index="208" node_type="writer" parent_index="149">nama_guru</paragraph>
+ <paragraph index="211" node_type="writer" parent_index="149">VARCHAR</paragraph>
+ <paragraph index="214" node_type="writer" parent_index="149">100</paragraph>
+ <paragraph index="217" node_type="writer" parent_index="149">NOT FULL</paragraph>
+ <paragraph index="220" node_type="writer" parent_index="149">Nama guru</paragraph>
+ <paragraph index="223" node_type="writer" parent_index="149">4</paragraph>
+ <paragraph index="226" node_type="writer" parent_index="149">id_mapel</paragraph>
+ <paragraph index="229" node_type="writer" parent_index="149">INT</paragraph>
+ <paragraph index="232" node_type="writer" parent_index="149">11</paragraph>
+ <paragraph index="235" node_type="writer" parent_index="149">FK, NOT FULL</paragraph>
+ <paragraph index="238" node_type="writer" parent_index="149">ID mata pelajaran </paragraph>
+ <paragraph index="241" node_type="writer" parent_index="149">5</paragraph>
+ <paragraph index="244" node_type="writer" parent_index="149">(tambahan)</paragraph>
+ <paragraph index="247" node_type="writer" parent_index="149">VARCHAR</paragraph>
+ <paragraph index="250" node_type="writer" parent_index="149">150</paragraph>
+ <paragraph index="253" node_type="writer" parent_index="149">NULL </paragraph>
+ <paragraph index="256" node_type="writer" parent_index="149">Alamat guru</paragraph>
+ <paragraph index="259" node_type="writer" parent_index="149">6</paragraph>
+ <paragraph index="262" node_type="writer" parent_index="149">(tambahan)</paragraph>
+ <paragraph index="265" node_type="writer" parent_index="149">VARCHAR</paragraph>
+ <paragraph index="268" node_type="writer" parent_index="149">15</paragraph>
+ <paragraph index="271" node_type="writer" parent_index="149">NULL</paragraph>
+ <paragraph index="274" node_type="writer" parent_index="149">Nomor telepon</paragraph>
+ <paragraph index="277" node_type="writer">BAGIAN 2: Perancangan &amp; Analisis Relasi Antar-Tabel (Foreign Key)</paragraph>
+ <paragraph index="278" node_type="writer">A. Identifikasi Relasi, Kardinalitas, dan Aturan Bisnis</paragraph>
+ <object index="279" name="Table6" object_type="table"/>
+ <paragraph index="281" node_type="writer" parent_index="279">Tabel Induk
+(Parent)</paragraph>
+ <paragraph index="284" node_type="writer" parent_index="279">Primary Key
+(PK)</paragraph>
+ <paragraph index="287" node_type="writer" parent_index="279">Tabel Anak
+(Child)</paragraph>
+ <paragraph index="290" node_type="writer" parent_index="279">Foreign Key
+(FK)</paragraph>
+ <paragraph index="293" node_type="writer" parent_index="279">Kardinalitas
+(1:1 / 1:N)</paragraph>
+ <paragraph index="296" node_type="writer" parent_index="279">Penjelasan Aturan Bisnis</paragraph>
+ <paragraph index="299" node_type="writer" parent_index="279">tbl_mapel</paragraph>
+ <paragraph index="302" node_type="writer" parent_index="279">id_mapel</paragraph>
+ <paragraph index="305" node_type="writer" parent_index="279">tbl_guru</paragraph>
+ <paragraph index="308" node_type="writer" parent_index="279">id_mapel</paragraph>
+ <paragraph index="311" node_type="writer" parent_index="279">1:N</paragraph>
+ <paragraph index="314" node_type="writer" parent_index="279">Satu mata pelajaran dapat di ajarkan oleh banyak guru</paragraph>
+ <paragraph index="318" node_type="writer">B. Sketsa Diagram Relasi / Relational Schema (tbl_mapel &lt;-&gt; tbl_guru)</paragraph>
+ <object index="319" name="Table7" object_type="table"/>
+ <paragraph index="321" node_type="writer" parent_index="319">Gambarkan kotak tbl_mapel dan tbl_guru lengkap dengan field PK, FK, garis penghubung relasi (PK -&gt; FK), dan simbol kardinalitas (1 : N)</paragraph>
+ <paragraph index="360" node_type="writer" parent_index="319">:</paragraph>
+</indexing>
